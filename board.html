@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"> 
+<title>Domino's Pizza</title>
+<link rel="shortcut icon" href="image/favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="board noticepg">
+<div id="wrap">
+  <header class="subheader" include-html="subheader.html"></header>
+
+
+  <section>
+    <div class="smenu">
+      <a href="board.html" class="active">공지사항</a>
+      <a href="press.html" >보도자료</a>
+    </div>
+
+    <div section-in>
+      <div class="title"><h1>공지사항</h1></div>
+      <div class="notice scroll-item up-in">
+        <table>
+          <thead>
+            <tr>
+              <th>번호</th>
+              <th>제목</th>
+              <th>작성일</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td class="title">
+                <a href="#none">음료 6종 가격인상 안내</a>
+              </td>
+              <td>2026-05-04</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td class="title">
+                <a href="#none">개인정보 처리방침 개정 안내 (2026년 4월 30일 적용)</a>
+              </td>
+              <td>2026-04-29</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td class="title">
+                <a href="#none">26년 2월 17일 설날 당일 영업매장 안내</a>
+              </td>
+              <td>2026-02-10</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td class="title">
+                <a href="#none">개인정보 처리방침 개정 안내 (2025년 12월 30일 적용)</a>
+              </td>
+              <td>2025-12-22</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td class="title" >
+                <a href="#none">개인정보 처리방침 개정 안내 (2025년 10월 13일 적용)</a>
+              </td>
+              <td>2025-10-02</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td class="title">
+                <a href="#none">25년 10월 6일 추석당일 영업 매장 안내</a>
+              </td>
+              <td>2025-10-01</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td class="title">
+                <a href="#none">원 유니버스 페스티벌 티켓 프로모션 이벤트 당첨 안내</a>
+              </td>
+              <td>2025-08-12</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td class="title">
+                <a href="#none">위치기반 서비스 이용약관 개정 고지 (2025년 8월 27일 적용)</a>
+              </td>
+              <td>2026-07-21</td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td class="title">
+                <a href="none">도미노피자×코카콜라 2025 워터밤 스프라이트 티켓 찬스 이벤트 당첨 안내</a>
+              </td>
+              <td>2026-06-16</td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td class="title">
+                <a href="#none">25년 6월 KT vs KIA 프로야구 관람권 추첨증정 이벤트 당첨자 안내</a>
+              </td>
+              <td>2026-06-13</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <footer class="brandfooter" include-html="footer.html"></footer>
+</div>
+
+<script src="js/includeHTML.js"></script>
+<script src="js/includeRouter.js"></script>
+<script src="js/index.js"></script>
+<script>
+  includeHTML( function () {
+    initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+    includeRouter( function () {
+      initAll(); // 페이지 바뀔 때
+    });
+  });
+</script>
+
+</body>
+</html>

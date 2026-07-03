@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"> 
+<title>Domino's Pizza</title>
+<link rel="shortcut icon" href="image/favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="volunteer">
+<div id="wrap">
+  <header class="subheader" include-html="subheader.html"></header>
+
+
+  <h1>사회공헌활동</h1>
+  <section>
+    <div class="section-in scroll-item up-in">
+      <div class="title active" data-image="image/green_logo.png">
+        <h3>어깨동무캠페인</h3>
+      </div>
+      <div class="desc active">
+        도미노피자는 초록우산어린이재단 본부에서 ‘어깨동무 캠페인 시즌11’ 협약을 체결했습니다. <br> 어깨동무 캠페인은 현실적인 어려움이 있는 아동들에게 도미노피자 희망나눔 캠페인의 <br> 판매 수익금으로 조성된 ‘희망나눔기금’과 도미노피자 임직원들의 후원금을 모아 전달하는 <br> 사회공헌활동입니다.
+      </div>
+
+      <div class="title" data-image="image/hope_campaign.png">
+        <h3>희망 + 나눔 캠페인</h3>
+      </div>
+      <div class="desc">
+        도미노피자의 ‘희망 + 나눔 캠페인’은 2006년부터 시작된 매출의 일부 및
+        임직원, 점주의 기부금으로 적립하는 사회공헌 캠페인입니다. <br>
+
+        적립된 ‘희망나눔기금’은 서울대어린이병원, 삼성서울병원, 강남세브란스병원 등에서
+        환아 치료비 지원 및 소아질환 연구, 아동복지 기금으로 사용되고 있습니다.
+        또한 산불 피해 복구 성금 전달 등을 통해
+        환아 후원을 넘어 더 많은 사람들에게 도움이 될 수 있도록 노력하고 있습니다.
+      </div>
+
+      <div class="title" data-image="image/party_car.png">
+        <h3>출동! 도미노 희망 파티카</h3>
+      </div>
+      <div class="desc">
+        도미노 파티카(Domino’s Party Car)가 소외 이웃과 의료진 등 도움이 필요한 곳 어디든 찾아가 따뜻한 식사를 대접합니다.
+        도미노피자는 2008년 10월부터 적극적인 사회공헌 활동을 위해 차량 내 피자를 만들 수 있는 시설이 탑재된 ‘파티카’로 전국의
+        소외된 이웃들을 찾아가 사랑을 배달해주고 있습니다.
+      </div>
+
+      <div class="title" data-image="image/year20_program.png">
+        <h3>20명의 소원성취프로그램</h3>
+      </div>
+      <div class="desc">
+        <span>한국 도미노피자가 소원을 이루어 드립니다.</span>
+        20명의 소원성취 프로젝트는 한국도미노피자 창립 20주년을 맞이하여 늘 우리 사회의 이웃들에게 관심을 가지고, 고객으로부터 받은 사랑을 <br>고객에게 돌려주기 위한 한국도미노피자 소원성취 프로그램입니다. <br>
+
+        한국도미노피자 창립 20주년을 기념해 마련한 소원성취 프로젝트는
+        홈페이지를 통해 기간 내 <br> 접수된 총 7천여 건의 사연 중 네티즌 투표와
+        내부심사를 거쳐 최종 20명의 다양한 소원이 선정되어 한 사람 당 500만원
+        한도 내에서 소원을 들어주었습니다.
+      </div>
+
+      <div class="title" data-image="image/year20_hope.png">
+        <h3>환아 20명에게 새희망을</h3>
+      </div>
+      <div class="desc">
+        창림 20주년을 맞이해 20명의 환아들에게 꿈과 희망을 심어주기 위한
+        이 캠페인은, 서울대어린이병원 환아 중 경제적으로 어려움을 겪고 있는
+        환아 가족에게 치료비를 지원했습니다. <br>
+
+        도미노피자는 새로운 희망나눔을 통해 어린이들에게는 환한 웃음을,
+        가족들에게는 새 희망을 <br> 되찾아주고 있습니다.
+      </div>
+    </div>
+    <div class="image scroll-item up-in">
+      <img src="image/green_logo.png" alt="">
+    </div>
+  </section>
+  <footer class="footer" include-html="footer.html"></footer>
+</div>
+
+
+
+
+
+<script src="js/includeHTML.js"></script>
+<script src="js/includeRouter.js"></script>
+<script src="js/index.js"></script>
+<script>
+  includeHTML( function () {
+    initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+    includeRouter( function () {
+      initAll(); // 페이지 바뀔 때
+    });
+  });
+</script>
+
+</body>
+</html>

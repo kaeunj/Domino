@@ -1,0 +1,67 @@
+/* 
+모든 페이지에 사용하는 스타일을 작성한다.
+예) 큰제목, 작은제목, 소제목등...
+2번 이상 적용되는 것들은 모두 common 에 넣음
+피그마에서 많이 쓰는 폰트나 색상 저장해놓는 것처럼
+*/
+
+
+.smenu{
+  position: absolute;
+  top: 80px;
+	left: 0;
+  width: 100%;
+  height: 40px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #e7e7e7;
+  column-gap: 30px;
+  padding: 25px 0;
+  z-index: 10;
+}
+
+.smenu--scrolled{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.smenu a{
+  font-size: 14px;
+  color: #666;
+}
+
+.smenu a.active{color: #000;}
+
+.visual-text{
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 1;
+}
+
+.visual-text h2{
+  color: #fff;
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.scroll-item{
+  opacity: 0;
+  transition: 1s ease;
+}
+
+.up-in{
+  transform: translateY(150px);
+}
+
+.scroll-item.active{
+  opacity: 1;
+  transform: translateY(0);
+}

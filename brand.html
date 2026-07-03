@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"> 
+<title>Domino's Pizza</title>
+<!-- <link rel="shortcut icon" href="image/favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="brand">
+<div id="wrap">
+  <header class="subheader" include-html="subheader.html"></header>
+  <section id="sub1"></section>
+
+  <section>
+    <div class="smenu">
+      <a href="brand.html" class="active">도미노피자</a>
+      <a href="international.html">International</a>
+      <a href="location.html">오시는길</a>
+    </div>
+
+    <div class="section-in">
+      <div class="visual-text"><h2>도미노피자</h2></div>
+      <h2>Domino's Story</h2>
+      <div class="bra-con1 scroll-item up-in">
+        <div class="intro-image">
+          <img src="image/intro.jpg" alt="">
+        </div>
+        <p>
+          배달피자의 개념이 전무했던 1990년, 
+          한국도미노피자는 국내 최초 피자배달 전문 브랜드로
+          1호점인 오금점을 시작으로 2025년 현재 전국 484개 매장에서 고객이 원하는 가장 맛있고 영양 높은 피자를 가장 친절하게 고객들에게 제공하는 세계 배달 피자 리더 도미노피자로 자리매김하게 되었습니다.
+        </p>
+      </div>
+      <div class="bra-con2">
+        <h2>Domino's Keyword</h2>
+        <div class="sub-images">
+          <div class="subimg scroll-item up-in">
+            <div class="imgs"><img src="image/sub1-1.jpg" alt=""></div>
+            <p>안전하게</p>
+          </div>
+          <div class="subimg scroll-item up-in delay1">
+            <div class="imgs"><img src="image/sub1-2.jpg" alt=""></div>
+            <p>맛있게</p>
+          </div>
+          <div class="subimg scroll-item up-in delay2">
+            <div class="imgs"><img src="image/sub1-3.jpg" alt=""></div>
+            <p>친절하게</p>
+          </div>
+          <div class="subimg scroll-item up-in delay3">
+            <div class="imgs"><img src="image/sub1-4.png" alt=""></div>
+            <p>깨끗하게</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="brandfooter" include-html="footer.html"></footer>
+
+
+
+</div>
+
+  <script src="js/includeHTML.js"></script>
+<script src="js/includeRouter.js"></script>
+<script src="js/index.js"></script>
+<script>
+  includeHTML( function () {
+    initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+    includeRouter( function () {
+      initAll(); // 페이지 바뀔 때
+    });
+  });
+</script>
+
+</body>
+</html>

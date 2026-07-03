@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"> 
+<title>Domino's Pizza</title>
+<link rel="shortcut icon" href="image/favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="press noticepg" >
+<div id="wrap">
+  <header class="subheader" include-html="subheader.html"></header>
+
+
+  <section>
+    <div class="smenu">
+      <a href="board.html" >공지사항</a>
+      <a href="press.html" class="active" >보도자료</a>
+    </div>
+
+    <div section-in>
+      <div class="title"><h1>보도자료</h1></div>
+      <div class="notice scroll-item up-in">
+        <table>
+          <thead>
+            <tr>
+              <th>번호</th>
+              <th>제목</th>
+              <th>작성일</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td class="title">
+                <a href="#none">도미노피자, ‘제21회 도미노피자기 전국 리틀야구대회’ 성료</a>
+              </td>
+              <td>2026-05-12</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td class="title">
+                <a href="#none">도미노피자, 어린이날 맞아 슬라임 테마파크 ‘슬라라’ 입장권 증정</a>
+              </td>
+              <td>2026-05-04</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td class="title">
+                <a href="#none">도미노피자, ‘제21회 도미노피자기 전국 리틀야구대회’ 오늘 개최</a>
+              </td>
+              <td>2026-04-30</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td class="title">
+                <a href="#none">도미노피자, ‘월드비전 세계시민학교 캠페인’ 후원</a>
+              </td>
+              <td>2026-04-28</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td class="title" >
+                <a href="#none">도미노피자, ‘고유가 피해지원금’ 27일부터 사용 가능</a>
+              </td>
+              <td>2026-04-22</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td class="title">
+                <a href="#none">도미노피자, 장애인의 날 맞아 ‘성남시한마음복지관’에 파티카로</a>
+              </td>
+              <td>2026-04-20</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td class="title">
+                <a href="#none">도미노피자, 장애인의 날 맞아 ‘성남시한마음복지관’에 파티카로</a>
+              </td>
+              <td>2026-04-20</td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td class="title">
+                <a href="#none">도미노피자, 5월 파티카 피자교실 참가자 모집</a>
+              </td>
+              <td>2026-04-17</td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td class="title">
+                <a href="none">도미노피자, 뮤지컬 '데스노트' 티켓 제공 프로모션 진행</a>
+              </td>
+              <td>2026-04-15</td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td class="title">
+                <a href="#none">도미노피자, ‘봄날 반값 피크닉’ 프로모션 진행</a>
+              </td>
+              <td>2026-04-07</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <footer class="brandfooter" include-html="footer.html"></footer>
+</div>
+
+<script src="js/includeHTML.js"></script>
+<script src="js/includeRouter.js"></script>
+<script src="js/index.js"></script>
+<script>
+  includeHTML( function () {
+    initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+    includeRouter( function () {
+      initAll(); // 페이지 바뀔 때
+    });
+  });
+</script>
+
+</body>
+</html>

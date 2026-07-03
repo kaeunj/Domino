@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"> 
+<title>Domino's Pizza</title>
+<!-- <link rel="shortcut icon" href="image/favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="location">
+<div id="wrap">
+  <header class="subheader" include-html="subheader.html"></header>
+
+  <section>
+    <div class="smenu">
+      <a href="brand.html" >도미노피자</a>
+      <a href="international.html" >International</a>
+      <a href="location.html" class="active">오시는길</a>
+    </div>
+
+    <div class="loctitle">
+      <h1>오시는길</h1>
+    </div>
+    <div class="loc scroll-item up-in">
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3165.4054356532515!2d127.03627002629432!3d37.49835472803407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca40201e818bd%3A0xff4c4873e359c7c0!2z64-E66-464W47ZS87J6QIOuzuOyCrA!5e0!3m2!1sko!2skr!4v1779260557253!5m2!1sko!2skr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="contact">
+					<p><i class="fa-solid fa-location-dot"></i>서울특별시 강남구 역삼로25길 35(역삼동, 청오큐브타워)</p>
+					<p><i class="fa-solid fa-phone"></i> 02-6954-3082</p>
+					<p><i class="fa-solid fa-fax"></i> 02-6954-3077 </p>
+			</div>
+		</div>
+  </section>
+  <footer include-html="footer.html"></footer>
+</div>
+
+<script src="js/includeHTML.js"></script>
+<script src="js/includeRouter.js"></script>
+<script src="js/index.js"></script>
+<script>
+  includeHTML( function () {
+    initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+    includeRouter( function () {
+      initAll(); // 페이지 바뀔 때
+    });
+  });
+</script>
+
+</body>
+</html>

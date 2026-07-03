@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"> 
+<title>Domino's Pizza</title>
+<link rel="shortcut icon" href="image/favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="contact">
+<div id="wrap">
+  <header class="subheader" include-html="subheader.html"></header>
+
+  <section>
+    <div class="smenu">
+      <a href="info.html" >가맹안내</a>
+      <a href="procedure.html" >가맹개설절차</a>
+      <a href="contact.html" class="active">가맹상담신청</a>
+    </div>
+
+    <h1>가맹상담신청</h1>
+    <div class="section-in ">
+      <div class="online scroll-item up-in">
+        <form class="mail">
+          <div class="input-box">
+            <label>이름</label>
+            <input type="text" name="name" >
+          </div>
+          <div class="input-box">
+            <label>연락처</label>
+            <input type="tel">
+          </div>
+          <div class="input-box">
+            <label>이메일</label>
+            <input type="text" name="email">
+          </div>
+          <div class="input-box">
+            <label>제목</label>
+            <input type="text" name="subject">
+          </div>
+          <div class="input-box">
+            <label>내용</label>
+            <textarea name="message"></textarea>
+          </div>
+          <label class="form-consent" for="privacy">
+            <input type="checkbox" id="privacy" name="privacy" required>
+            <span>신청을 위한 개인정보 수집 및 이용에 동의합니다. <em>(필수)</em></span>
+          </label>
+          <div class="btn-area">
+            <button type="submit" class="btn">신청하기</button>                 
+          </div>
+        </form> 	
+      </div>
+    </div>
+  </section>
+  <footer class="brandfooter" include-html="footer.html"></footer>
+</div>
+
+<script src="js/includeHTML.js"></script>
+<script src="js/includeRouter.js"></script>
+<script src="js/index.js"></script>
+<script>
+  includeHTML( function () {
+    initAll();  // 처음 로딩(내가 만드는 js파일 불러옴)
+    includeRouter( function () {
+      initAll(); // 페이지 바뀔 때
+    });
+  });
+</script>
+
+</body>
+</html>
